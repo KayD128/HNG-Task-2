@@ -1,0 +1,11 @@
+-- CREATE TABLE payments (
+--   payment_id SERIAL PRIMARY KEY,
+--   ride_id  INT REFERENCES riders(rider_id),
+--   amount REAL,
+--   method VARCHAR(255),
+--   paid_date TEXT
+-- );
+
+-- select * from payments
+-- ALTER TABLE payments
+-- DROP CONSTRAINT payments_customer_id_fkey;
